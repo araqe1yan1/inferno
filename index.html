@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <meta name="google-site-verification" content="kNqhoPj1xWY95vxTC-NXlZ5GIRx5GwsPaY6Agh2tRQc" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+   <link href="https://fonts.googleapis.com/css2?family=Armenian&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@100;700&family=Roboto:wght@100&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+  </head>
+  <body>
+
+    <div id="ob">
+      <div id="calc">
+        <p class="in">Կուրս "EUR/USD":</p>
+        <input
+          type="number"
+          id="usd"
+          placeholder="Օրինակ` 1,0890"
+          class="hover"
+          style="border-radius: 8px"
+        />
+        <br />
+        <p class="in">Մեքենայի արժեքը:</p>
+        <input
+          type="number"
+          id="price"
+          placeholder="Մեքենայի արժեքը:"
+          class="hover"
+          style="border-radius: 8px"
+        />
+        <br />
+        <p class="in">Աճուրդ:</p>
+        <select id="auction" class="hover" style="border-radius: 8px">
+          <option value="copart">copart</option>
+          <option value="iaai">iaai</option>
+        </select>
+        
+        <br />
+          <button onclick="mynewfunction()" style="font-weight: 200; border-radius: 10px; background: orange;">
+          Հաստատել
+        </button>
+        <br />
+        <p class="in">Փոխադրում:</p>
+        
+        <select
+          id="shipping"
+          class="hover"
+          style="border-radius: 10px; width: 170px"
+        >
+          <option class="texas" value="2295">ABILENE - Texas</option>
+<option class="california" value="2895">ADELANTO - California</option>
+<option class="hawaii" value="5245">ADP TOWING MAUI - Hawaii</option>
+<option class="newyork" value="2145">ALBANY - New York</option>
+<option class="newmexico" value="2545">ALBUQUERQUE - New Mexico</option>
+<option class="pennsylvania" value="2320">ALTOONA - Pennsylvania</option>
+<option class="texas" value="2470">AMARILLO - Texas</option>
+<option class="alaska" value="1750">ANCHORAGE - Alaska</option>
+<option class="texas" value="2370">ANDREWS - Texas</option>
+<option class="california" value="2995">ANTELOPE - California</option>
+<option class="wisconsin" value="2395">APPLETON - Wisconsin</option>
+<option class="georgia" value="2095">ATLANTA EAST - Georgia</option>
+<option class="georgia" value="2120">ATLANTA NORTH - Georgia</option>
+<option class="georgia" value="2095">ATLANTA SOUTH - Georgia</option>
+<option class="georgia" value="2095">ATLANTA WEST - Georgia</option>
+<option class="texas" value="2195">AUSTIN - Texas</option>
+<option class="california" value="2945">BAKERSFIELD - California</option>
+<option class="maryland" value="2145">BALTIMORE - Maryland</option>
+<option class="maryland" value="2145">BALTIMORE EAST - Maryland</option>
+<option class="louisiana" value="2220">BATON ROUGE - Louisiana</option>
+<option class="montana" value="3495">BILLINGS - Montana</option>
+<option class="alabama" value="2170">BIRMINGHAM - Alabama</option>
+<option class="northdakota" value="3995">BISMARCK - North Dakota</option>
+<option class="idaho" value="3095">BOISE - Idaho</option>
+<option class="newyork" value="2370">BUFFALO - New York</option>
+<option class="alberta" value="3820">CALGARY - Alberta</option>
+<option class="newhampshire" value="2270">CANDIA - New Hampshire</option>
+<option class="georgia" value="2095">CARTERSVILLE - Georgia</option>
+<option class="wyoming" value="2755">CASPER - Wyoming</option>
+<option class="pennsylvania" value="2220">CHAMBERSBURG - Pennsylvania</option>
+<option class="westvirginia" value="2445">CHARLESTON - West Virginia</option>
+<option class="illinois" value="2250">CHICAGO NORTH - Illinois</option>
+<option class="illinois" value="2250">CHICAGO SOUTH - Illinois</option>
+<option class="illinois" value="2250">CHICAGO SOUTH-Woodmar/Heights sublot - Illinois</option>
+<option class="northcarolina" value="2120">CHINA GROVE - North Carolina</option>
+<option class="indiana" value="2370">CICERO - Indiana</option>
+<option class="ohio" value="2370">CLEVELAND EAST - Ohio</option>
+<option class="ohio" value="2370">CLEVELAND WEST - Ohio</option>
+<option class="colorado" value="2720">COLORADO SPRINGS - Colorado</option>
+<option class="ohio" value="2370">COLUMBUS - Ohio</option>
+<option class="northcarolina" value="2120">CONCORD - North Carolina</option>
+<option class="texas" value="2220">CORPUS CHRISTI - Texas</option>
+<option class="georgia" value="2070">CRASHEDTOYS ATLANTA - Georgia</option>
+    <option class="texas" value="2220">CRASHEDTOYS DALLAS - Texas</option>
+    <option class="minnesota" value="2670">CRASHEDTOYS EAST BETHEL - Minnesota</option>
+    <option class="iowa" value="1870">CRASHEDTOYS ELDRIDGE - Iowa</option>
+    <option class="minnesota" value="2070">CRASHEDTOYS MINNEAPOLIS - Minnesota</option>
+    <option class="california" value="2170">CRASHEDTOYS SACRAMENTO - California</option>
+    <option class="texas" value="2220">DALLAS - Texas</option>
+    <option class="texas" value="2220">DALLAS SOUTH - Texas</option>
+    <option class="virginia" value="2120">DANVILLE - Virginia</option>
+    <option class="iowa" value="2395">DAVENPORT - 169 Davenport sublot - Iowa</option>
+    <option class="iowa" value="2395">DAVENPORT - Iowa</option>
+    <option class="ohio" value="2370">DAYTON - Ohio</option>
+    <option class="colorado" value="2720">DENVER - Colorado</option>
+    <option class="colorado" value="2720">DENVER CENTRAL - Colorado</option>
+    <option class="colorado" value="2720">DENVER SOUTH - Colorado</option>
+    <option class="iowa" value="2470">DES MOINES - Iowa</option>
+    <option class="michigan" value="2470">DETROIT - Michigan</option>
+    <option class="hawaii" value="5745">DK TOWING HILO - Hawaii</option>
+    <option class="hawaii" value="5745">DK TOWING KAUAI - Hawaii</option>
+    <option class="alabama" value="2170">DOTHAN - Alabama</option>
+    <option class="indiana" value="2250">DYER - Indiana</option>
+    <option class="kentucky" value="2345">EARLINGTON - Kentucky</option>
+    <option class="alberta" value="3820">EDMONTON - Alberta</option>
+    <option class="texas" value="2370">EL PASO - Texas</option>
+    <option class="oregon" value="3020">EUGENE - Oregon</option>
+    <option class="rhodeisland" value="2220">EXETER - Rhode Island</option>
+    <option class="georgia" value="2070">FAIRBURN - Georgia</option>
+    <option class="arkansas" value="2420">FAYETTEVILLE - Arkansas</option>
+    <option class="michigan" value="2520">FLINT - Michigan</option>
+    <option class="indiana" value="2370">FORT WAYNE - Indiana</option>
+    <option class="virginia" value="2070">FREDERICKSBURG - Virginia</option>
+    <option class="massachusetts" value="2245">FREETOWN - Massachusetts</option>
+    <option class="california" value="2970">FRESNO - California</option>
+    <option class="florida" value="2095">FT. PIERCE - Florida</option>
+    <option class="texas" value="2220">FT. WORTH - Texas</option>
+    <option class="northcarolina" value="2145">GASTONIA - North Carolina</option>
+<option class="newjersey" value="2070">GLASSBORO EAST - New Jersey</option>
+<option class="newjersey" value="2070">GLASSBORO WEST - New Jersey</option>
+<option class="washington" value="2795">GRAHAM - Washington</option>
+<option class="southcarolina" value="3570">GREER - South Carolina</option>
+<option class="novascotia" value="4370">HALIFAX - Nova Scotia</option>
+<option class="indiana" value="1995">HAMMOND - Indiana</option>
+<option class="virginia" value="1970">HAMPTON - Virginia</option>
+<option class="pennsylvania" value="2145">HARRISBURG - Pennsylvania</option>
+<option class="connecticut" value="2095">HARTFORD - Connecticut</option>
+<option class="indiana" value="2095">HARTFORD CITY - Indiana</option>
+<option class="connecticut" value="2120">HARTFORD SPRINGFIELD - Connecticut</option>
+<option class="california" value="2995">HAYWARD - California</option>
+<option class="montana" value="3395">HELENA - Montana</option>
+<option class="hawaii" value="3940">HONOLULU - Hawaii</option>
+<option class="texas" value="2125">HOUSTON - Texas</option>
+<option class="texas" value="2125">HOUSTON EAST - Texas</option>
+<option class="indiana" value="2370">INDIANAPOLIS - Indiana</option>
+<option class="michigan" value="2470">IONIA - Michigan</option>
+<option class="mississippi" value="2220">JACKSON - Mississippi</option>
+<option class="florida" value="2020">JACKSONVILLE EAST - Florida</option>
+<option class="florida" value="2020">JACKSONVILLE NORTH - Florida</option>
+<option class="florida" value="2020">JACKSONVILLE WEST - Florida</option>
+<option class="kansas" value="2420">KANSAS CITY - Kansas</option>
+<option class="hawaii" value="5095">KENS TOWING HILO - Hawaii</option>
+<option class="michigan" value="2820">KINCHELOE - Michigan</option>
+<option class="tennessee" value="2195">KNOXVILLE - Tennessee</option>
+<option class="michigan" value="2470">LANSING - Michigan</option>
+<option class="nevada" value="2920">LAS VEGAS - Nevada</option>
+<option class="kentucky" value="2345">LEXINGTON EAST - Kentucky</option>
+<option class="kentucky" value="2345">LEXINGTON WEST - Kentucky</option>
+<option class="nebraska" value="2520">LINCOLN - Nebraska</option>
+<option class="arkansas" value="2395">LITTLE ROCK - Arkansas</option>
+<option class="ontario" value="2620">LONDON - Ontario</option>
+<option class="california" value="2745">LONG BEACH - California</option>
+<option class="newyork" value="2120">LONG ISLAND - New York</option>
+<option class="texas" value="2220">LONGVIEW - Texas</option>
+<option class="california" value="2755">LOS ANGELES - California</option>
+<option class="kentucky" value="2345">LOUISVILLE - Kentucky</option>
+<option class="texas" value="2220">LUFKIN - Texas</option>
+<option class="northcarolina" value="2120">LUMBERTON - North Carolina</option>
+<option class="maine" value="2345">LYMAN - Maine</option>
+<option class="georgia" value="2045">MACON - Georgia</option>
+<option class="wisconsin" value="2370">MADISON - Wisconsin</option>
+<option class="wisconsin" value="2370">MADISON SOUTH - Wisconsin</option>
+<option class="california" value="2995">MARTINEZ - California</option>
+<option class="texas" value="2295">MCALLEN - Texas</option>
+<option class="northcarolina" value="2120">MEBANE - North Carolina</option>
+<option class="tennessee" value="2295">MEMPHIS - Tennessee</option>
+<option class="florida" value="2020">MIAMI CENTRAL - Florida</option>
+<option class="florida" value="2020">MIAMI NORTH - Florida</option>
+<option class="florida" value="2045">MIAMI SOUTH - Florida</option>
+<option class="wisconsin" value="2295">MILWAUKEE - Stutervant sublot - Wisconsin</option>
+<option class="wisconsin" value="2295">MILWAUKEE - Waukesha sublot - Wisconsin</option>
+<option class="wisconsin" value="2295">MILWAUKEE - Wisconsin</option>
+<option class="wisconsin" value="2295">MILWAUKEE NORTH - Wisconsin</option>
+<option class="wisconsin" value="#ЗНАЧ!">MILWAUKEE- Yard 339 Milwaukee sublot - Wisconsin</option>
+<option class="minnesota" value="2520">MINNEAPOLIS - Minnesota</option>
+<option class="minnesota" value="2520">MINNEAPOLIS NORTH - Minnesota</option>
+<option class="missouri" value="2420">MO - COLUMBIA - Missouri</option>
+<option class="alabama" value="2195">MOBILE - Alabama</option>
+<option class="alabama" value="2195">MOBILE SOUTH - Alabama</option>
+<option class="northcarolina" value="2120">MOCKSVILLE - North Carolina</option>
+<option class="newbrunswick" value="3645">MONCTON - New Brunswick</option>
+<option class="alabama" value="2195">MONTGOMERY - Alabama</option>
+<option class="quebec" value="2870">MONTREAL - Quebec</option>
+<option class="massachusetts" value="2320">N.Boston-ROWLEY Sublot - Massachusetts</option>
+<option class="tennessee" value="2195">NASHVILLE - Tennessee</option>
+<option class="louisiana" value="2220">NEW ORLEANS - Louisiana</option>
+<option class="new-york" value="2095">NEWBURGH - New York</option>
+<option class="massachusetts" value="2245">NORTH BOSTON - Massachusetts</option>
+<option class="southcarolina" value="2070">NORTH CHARLESTON - South Carolina</option>
+<option class="washington" value="2845">NORTH SEATTLE - Washington</option>
+<option class="florida" value="2195">OCALA - Florida</option>
+<option class="utah" value="3145">OGDEN - Utah</option>
+<option class="oklahoma" value="2345">OKLAHOMA CITY - Oklahoma</option>
+<option class="florida" value="2145">ORLANDO - Florida</option>
+<option class="florida" value="2145">ORLANDO NORTH - Florida</option>
+<option class="florida" value="2145">ORLANDO SOUTH - Florida</option>
+<option class="washington" value="2995">PASCO - Washington</option>
+<option class="illinois" value="2370">PEORIA - Illinois</option>
+<option class="pennsylvania" value="2070">PHILADELPHIA - Pennsylvania</option>
+<option class="pennsylvania" value="2070">PHILADELPHIA EAST - Pennsylvania</option>
+<option class="arizona" value="2945">PHOENIX - Arizona</option>
+<option class="pennsylvania" value="2270">PITTSBURGH EAST - Pennsylvania</option>
+<option class="pennsylvania" value="2320">PITTSBURGH NORTH - Pennsylvania</option>
+<option class="pennsylvania" value="2320">PITTSBURGH SOUTH - Pennsylvania</option>
+<option class="pennsylvania" value="2320">PITTSBURGH WEST - Pennsylvania</option>
+<option class="oregon" value="2895">PORTLAND NORTH - Oregon</option>
+<option class="oregon" value="2945">PORTLAND SOUTH - Oregon</option>
+<option class="florida" value="2120">PUNTA GORDA - Florida</option>
+<option class="northcarolina" value="2120">RALEIGH - North Carolina</option>
+<option class="california" value="2795">RANCHO CUCAMONGA - California</option>
+<option class="california" value="3395">REDDING - California</option>
+<option class="nevada" value="3145">RENO - Nevada</option>
+<option class="virginia" value="1995">RICHMOND - Virginia</option>
+<option class="virginia" value="1995">RICHMOND EAST - Virginia</option>
+<option class="newyork" value="2320">ROCHESTER - New York</option>
+<option class="california" value="2995">SACRAMENTO - California</option>
+<option class="utah" value="3245">SALT LAKE CITY - Utah</option>
+<option class="utah" value="3145">SALT LAKE CITY NORTH - Utah</option>
+<option class="texas" value="2245">SAN ANTONIO - Texas</option>
+<option class="california" value="2795">SAN BERNARDINO - California</option>
+<option class="california" value="2895">SAN DIEGO - California</option>
+<option class="california" value="2995">SAN JOSE - California</option>
+<option class="georgia" value="1920">SAVANNAH - Georgia</option>
+<option class="georgia" value="1970">SAVANNAH / VERTIA SUBLOT - Georgia</option>
+<option class="southcarolina" value="2070">SC - COLUMBIA - South Carolina</option>
+<option class="pennsylvania" value="2120">SCRANTON - Pennsylvania</option>
+<option class="delaware" value="2195">SEAFORD - Delaware</option>
+<option class="louisiana" value="2260">SHREVEPORT - Louisiana</option>
+<option class="missouri" value="2545">SIKESTON - Missouri</option>
+<option class="california" value="2995">SO SACRAMENTO - California</option>
+<option class="newjersey" value="2020">SOMERVILLE - New Jersey</option>
+<option class="massachusetts" value="2245">SOUTH BOSTON - Massachusetts</option>
+<option class="southcarolina" value="2095">SPARTANBURG - South Carolina</option>
+<option class="washington" value="2995">SPOKANE - Washington</option>
+<option class="missouri" value="2420">SPRINGFIELD - Missouri</option>
+<option class="minnesota" value="2570">ST. CLOUD - Minnesota</option>
+<option class="newfoundlandlabrador" value="4220">ST. JOHN'S - Newfoundland and Lab</option>
+<option class="missouri" value="2370">ST. LOUIS - Missouri</option>
+<option class="california" value="2795">SUN VALLEY - California</option>
+<option class="newyork" value="2195">SYRACUSE - New York</option>
+<option class="illinois" value="2370">Southern Illinois - Illinois</option>
+<option class="florida" value="2120">TALLAHASSEE - Florida</option>
+<option class="florida" value="2145">TAMPA SOUTH - Florida</option>
+<option class="florida" value="2145">TAMPA SOUTH - Mulberry Sublot - Florida</option>
+<option class="alabama" value="2220">TANNER - Alabama</option>
+<option class="georgia" value="2070">TIFTON - Georgia</option>
+<option class="ontario" value="2595">TORONTO - Ontario</option>
+<option class="hawaii" value="5295">TOW GUYS KAMUELA - Hawaii</option>
+<option class="newjersey" value="2020">TRENTON - New Jersey</option>
+<option class="arizona" value="2995">TUCSON - Arizona</option>
+<option class="oklahoma" value="2420">TULSA - Oklahoma</option>
+<option class="california" value="2995">VALLEJO - California</option>
+<option class="california" value="2795">VAN NUYS - California</option>
+<option class="texas" value="2270">WACO - Texas</option>
+<option class="kentucky" value="2345">WALTON - Kentucky</option>
+<option class="maryland" value="2120">WASHINGTON DC - Maryland</option>
+<option class="newhampshire" value="2270">WEBSTER - New Hampshire</option>
+<option class="florida" value="2065">WEST PALM BEACH - Florida</option>
+<option class="massachusetts" value="2245">WEST WARREN - Massachusetts</option>
+<option class="illinois" value="2250">WHEELING - Illinois</option>
+<option class="kansas" value="2495">WICHITA - Kansas</option>
+<option class="pennsylvania" value="2145">YORK HAVEN - Pennsylvania</option>
+        </select>
+
+        <select
+          id="largeshipping" hidden
+          class="hover"
+          style="border-radius: 8px; width: 170px"
+          
+        >
+          <option class="texas" value="2335">ABILENE - Texas</option>
+<option class="california" value="2795">ACE - Carson - California</option>
+<option class="california" value="2910">ACE - PERRIS 2 - California</option>
+<option class="california" value="2885">ACE - Perris - California</option>
+<option class="ohio" value="2410">AKRON-CANTON - Ohio</option>
+<option class="newyork" value="2185">ALBANY - New York</option>
+<option class="newmexico" value="2585">ALBUQUERQUE - New Mexico</option>
+<option class="pennsylvania" value="2360">ALTOONA - Pennsylvania</option>
+<option class="texas" value="2510">AMARILLO - Texas</option>
+<option class="california" value="2835">ANAHEIM - California</option>
+<option class="alaska" value="#ЗНАЧ!">ANCHORAGE - Alaska</option>
+<option class="wisconsin" value="2435">APPLETON - Wisconsin</option>
+<option class="northcarolina" value="2260">ASHEVILLE - North Carolina</option>
+<option class="kentucky" value="#ЗНАЧ!">ASHLAND - Kentucky</option>
+<option class="georgia" value="2135">ATLANTA - Georgia</option>
+<option class="georgia" value="2160">ATLANTA EAST - Georgia</option>
+<option class="georgia" value="2135">ATLANTA NORTH - Georgia</option>
+<option class="georgia" value="2135">ATLANTA SOUTH - Georgia</option>
+<option class="texas" value="2235">AUSTIN - Texas</option>
+<option class="newjersey" value="2035">AVENEL NEW JERSEY - New Jersey</option>
+<option class="maryland" value="2210">BALTIMORE - Maryland</option>
+<option class="louisiana" value="2310">BATON ROUGE - Louisiana</option>
+<option class="montana" value="3535">BILLINGS - Montana</option>
+<option class="alabama" value="2210">BIRMINGHAM - Alabama</option>
+<option class="idaho" value="3135">BOISE - Idaho</option>
+<option class="massachusetts" value="2285">BOSTON - SHIRLEY - Massachusetts</option>
+<option class="kentucky" value="#ЗНАЧ!">BOWLING GREEN - Kentucky</option>
+<option class="pennsylvania" value="2110">BRIDGEPORT - Pennsylvania</option>
+<option class="westvirginia" value="2485">BUCKHANNON - West Virginia</option>
+<option class="newyork" value="2410">BUFFALO - New York</option>
+<option class="vermont" value="2410">BURLINGTON - Vermont</option>
+<option class="wyoming" value="#ЗНАЧ!">CASPER - Wyoming</option>
+<option class="newjersey" value="2060">CENTRAL NEW JERSEY - New Jersey</option>
+<option class="southcarolina" value="2110">CHARLESTON - South Carolina</option>
+<option class="northcarolina" value="2160">CHARLOTTE - North Carolina</option>
+<option class="tennessee" value="2310">CHATTANOOGA - Tennessee</option>
+<option class="illinois" value="2290">CHICAGO-NORTH - Illinois</option>
+<option class="illinois" value="2290">CHICAGO-SOUTH - Illinois</option>
+<option class="illinois" value="2290">CHICAGO-WEST - Illinois</option>
+<option class="ohio" value="2410">CINCINNATI - Ohio</option>
+<option class="ohio" value="2410">CINCINNATI SOUTH - Ohio</option>
+<option class="florida" value="2185">CLEARWATER - Florida</option>
+<option class="ohio" value="2410">CLEVELAND - Ohio</option>
+<option class="california" value="2835">COLTON - California</option>
+<option class="southcarolina" value="2110">COLUMBIA - South Carolina</option>
+<option class="ohio" value="2410">COLUMBUS - Ohio</option>
+<option class="northcarolina" value="2160">CONCORD - North Carolina</option>
+<option class="texas" value="2260">CORPUS CHRISTI - Texas</option>
+<option class="virginia" value="2110">CULPEPER - Virginia</option>
+<option class="hawaii" value="5435">D&D TOWING INC MAUI - Hawaii</option>
+<option class="texas" value="2260">DALLAS - Texas</option>
+<option class="iowa" value="2435">DAVENPORT - Iowa</option>
+<option class="ohio" value="2410">DAYTON - Ohio</option>
+<option class="hawaii" value="5135">DC TOWING HILO - Hawaii</option>
+<option class="colorado" value="2760">DENVER - Colorado</option>
+<option class="colorado" value="2760">DENVER EAST - Colorado</option>
+<option class="iowa" value="2510">DES MOINES - Iowa</option>
+<option class="michigan" value="2510">DETROIT - Michigan</option>
+<option class="alabama" value="2210">DOTHAN - Alabama</option>
+<option class="maryland" value="2160">DUNDALK - Maryland</option>
+<option class="texas" value="2260">Dallas/Ft Worth - Texas</option>
+<option class="california" value="3035">EAST BAY - California</option>
+<option class="texas" value="2410">EL PASO - Texas</option>
+<option class="pennsylvania" value="2410">ERIE - Pennsylvania</option>
+<option class="oregon" value="3060">EUGENE - Oregon</option>
+<option class="newjersey" value="2060">Englishtown - New Jersey</option>
+<option class="northdakota" value="2760">FARGO - North Dakota</option>
+<option class="arkansas" value="2460">FAYETTEVILLE - Arkansas</option>
+<option class="michigan" value="2560">FLINT - Michigan</option>
+<option class="california" value="2835">FONTANA - California</option>
+<option class="florida" value="2185">FORT MYERS - Florida</option>
+<option class="florida" value="2135">FORT PIERCE - Florida</option>
+<option class="california" value="3035">FREMONT - California</option>
+<option class="california" value="3010">FRESNO - California</option>
+<option class="texas" value="2260">Fort Worth North - Texas</option>
+<option class="virginia" value="2110">Fredericksburg-South - Virginia</option>
+<option class="michigan" value="2510">GRAND RAPIDS - Michigan</option>
+<option class="northcarolina" value="2160">GREENSBORO - North Carolina</option>
+<option class="southcarolina" value="2135">GREENVILLE - South Carolina</option>
+<option class="mississippi" value="2260">GRENADA - Mississippi</option>
+<option class="mississippi" value="2235">GULF COAST - Mississippi</option>
+<option class="connecticut" value="2135">HARTFORD - Connecticut</option>
+<option class="connecticut" value="2135">HARTFORD-SOUTH - Connecticut</option>
+<option class="california" value="2935">HIGH DESERT - California</option>
+<option class="hawaii" value="3980">HONOLULU - Hawaii</option>
+<option class="texas" value="2165">HOUSTON - Texas</option>
+<option class="texas" value="2165">HOUSTON SOUTH - Texas</option>
+<option class="texas" value="2150">HOUSTON-NORTH - Texas</option>
+<option class="alabama" value="2285">HUNTSVILLE - Alabama</option>
+<option class="texas" value="#ЗНАЧ!">IAA CAT HOUSTON - Texas</option>
+<option class="indiana" value="2410">INDIANAPOLIS - Indiana</option>
+<option class="mississippi" value="2260">JACKSON - Mississippi</option>
+<option class="florida" value="2060">JACKSONVILLE - Florida</option>
+<option class="kansas" value="2460">KANSAS CITY - Kansas</option>
+<option class="tennessee" value="2235">KNOXVILLE - Tennessee</option>
+<option class="missouri" value="2460">Kansas City East - Missouri</option>
+<option class="louisiana" value="2235">LAFAYETTE - Louisiana</option>
+<option class="nevada" value="3010">LAS VEGAS - Nevada</option>
+<option class="maryland" value="2160">LAUREL - Maryland</option>
+<option class="hawaii" value="5785">LEE'S TOWING KAUAI - Hawaii</option>
+<option class="hawaii" value="5785">LEE'S TOWING KAUAI - Hawaii</option>
+<option class="illinois" value="2410">LINCOLN - Illinois</option>
+<option class="arkansas" value="2435">LITTLE ROCK - Arkansas</option>
+<option class="newyork" value="2160">LONG ISLAND - New York</option>
+<option class="texas" value="2260">LONGVIEW - Texas</option>
+<option class="california" value="2795">LOS ANGELES - California</option>
+<option class="kentucky" value="2385">LOUISVILLE - Kentucky</option>
+<option class="kentucky" value="2385">LOUISVILLE NORTH - Kentucky</option>
+<option class="texas" value="2435">LUBBOCK - Texas</option>
+<option class="southcarolina" value="2085">Lexington - South Carolina</option>
+<option class="california" value="2785">Los Angeles South - California</option>
+<option class="georgia" value="2110">MACON - Georgia</option>
+<option class="newhampshire" value="2310">MANCHESTER - New Hampshire</option>
+<option class="texas" value="2335">MCALLEN - Texas</option>
+<option class="tennessee" value="2335">MEMPHIS - Tennessee</option>
+<option class="maryland" value="2160">METRO DC - Maryland</option>
+<option class="florida" value="2060">MIAMI - Florida</option>
+<option class="florida" value="2085">MIAMI-NORTH - Florida</option>
+<option class="wisconsin" value="2335">MILWAUKEE - Wisconsin</option>
+<option class="minnesota" value="2560">MINNEAPOLIS/ST. PAUL - Minnesota</option>
+<option class="montana" value="3285">MISSOULA - Montana</option>
+<option class="tennessee" value="2235">NASHVILLE - Tennessee</option>
+<option class="delaware" value="2160">NEW CASTLE - Delaware</option>
+<option class="louisiana" value="2260">NEW ORLEANS - Louisiana</option>
+<option class="louisiana" value="2260">NEW ORLEANS EAST - Louisiana</option>
+<option class="newyork" value="2135">NEWBURGH - New York</option>
+<option class="california" value="2835">NORTH HOLLYWOOD - California</option>
+<option class="newjersey" value="2035">NORTHERN NEW JERSEY - New Jersey</option>
+<option class="virginia" value="2110">NORTHERN VIRGINIA - Virginia</option>
+<option class="louisiana" value="2260">New Orleans and Louisiana Flood - Louisiana</option>
+<option class="oklahoma" value="2385">OKLAHOMA CITY - Oklahoma</option>
+<option class="nebraska" value="2560">OMAHA - Nebraska</option>
+<option class="florida" value="2185">ORLANDO - Florida</option>
+<option class="florida" value="2185">ORLANDO-NORTH - Florida</option>
+<option class="kentucky" value="#ЗНАЧ!">PADUCAH - Kentucky</option>
+<option class="florida" value="2335">PENSACOLA - Florida</option>
+<option class="texas" value="2435">PERMIAN BASIN - Texas</option>
+<option class="pennsylvania" value="2110">PHILADELPHIA - Pennsylvania</option>
+<option class="arizona" value="2985">PHOENIX - Arizona</option>
+<option class="pennsylvania" value="2360">PITTSBURGH - Pennsylvania</option>
+<option class="pennsylvania" value="2360">PITTSBURGH-NORTH - Pennsylvania</option>
+<option class="wisconsin" value="2410">PORTAGE - Wisconsin</option>
+<option class="maine" value="2935">PORTLAND - GORHAM - Maine</option>
+<option class="oregon" value="2935">PORTLAND - Oregon</option>
+<option class="rhodeisland" value="2260">PROVIDENCE - Rhode Island</option>
+<option class="virginia" value="2260">PULASKI - Virginia</option>
+<option class="pennsylvania" value="2110">Philadelphia East - Pennsylvania</option>
+<option class="oregon" value="2935">Portland West - Oregon</option>
+<option class="northcarolina" value="2160">RALEIGH - North Carolina</option>
+<option class="nevada" value="3185">RENO - Nevada</option>
+<option class="virginia" value="2060">RICHMOND - Virginia</option>
+<option class="virginia" value="2235">ROANOKE - Virginia</option>
+<option class="newyork" value="2360">ROCHESTER - New York</option>
+<option class="maryland" value="2210">ROSEDALE - Maryland</option>
+<option class="california" value="3035">SACRAMENTO - California</option>
+<option class="utah" value="3185">SALT LAKE CITY - Utah</option>
+<option class="texas" value="2285">SAN ANTONIO - Texas</option>
+<option class="texas" value="2285">SAN ANTONIO-SOUTH - Texas</option>
+<option class="california" value="2885">SAN BERNARDINO - California</option>
+<option class="california" value="2935">SAN DIEGO - California</option>
+<option class="georgia" value="1960">SAVANNAH - Georgia</option>
+<option class="pennsylvania" value="2160">SCRANTON - Pennsylvania</option>
+<option class="washington" value="2860">SEATTLE - Washington</option>
+<option class="westvirginia" value="2485">SHADY SPRING - West Virginia</option>
+<option class="louisiana" value="2300">SHREVEPORT - Louisiana</option>
+<option class="southdakota" value="2760">SIOUX FALLS - South Dakota</option>
+<option class="indiana" value="2360">SOUTH BEND - Indiana</option>
+<option class="newjersey" value="2110">SOUTHERN NEW JERSEY - New Jersey</option>
+<option class="washington" value="3035">SPOKANE - Washington</option>
+<option class="missouri" value="2460">SPRINGFIELD - Missouri</option>
+<option class="illinois" value="2410">ST. LOUIS - Illinois</option>
+<option class="newyork" value="2235">SYRACUSE - New York</option>
+<option class="newjersey" value="2060">Sayreville - New Jersey</option>
+<option class="virginia" value="2010">Suffolk - Virginia</option>
+<option class="florida" value="2185">TAMPA - Florida</option>
+<option class="massachusetts" value="2285">TAUNTON - Massachusetts</option>
+<option class="virginia" value="2010">TIDEWATER - Virginia</option>
+<option class="georgia" value="2110">TIFTON - Georgia</option>
+<option class="arizona" value="3035">TUCSON - Arizona</option>
+<option class="oklahoma" value="2460">TULSA - Oklahoma</option>
+<option class="florida" value="2210">Tampa North - Florida</option>
+<option class="massachusetts" value="2285">Templeton - Massachusetts</option>
+<option class="hawaii" value="#ЗНАЧ!">"WEST HAWAII TOWING REPAIR INC KONA - Hawaii"</option>
+<option class="colorado" value="#ЗНАЧ!">WESTERN COLORADO - Colorado</option>
+<option class="kansas" value="2535">WICHITA - Kansas</option>
+<option class="northcarolina" value="2235">WILMINGTON - North Carolina</option>
+<option class="pennsylvania" value="2185">YORK SPRINGS - Pennsylvania</option>
+        </select>
+
+       <p style="margin-bottom: 3px;
+                  font-weight: 700;
+                  font-size: 15px;
+                  color: #3bff6f;">
+                  էլեկտրական:
+</p> 
+<input type="checkbox" id="myCheck">
+<button style="font-weight: 200; border-radius: 10px; background: #3bff6f;" onclick="chek()">Հաստատել</button>
+
+<p style="margin-bottom: 3px;
+                  font-weight: 700;
+                  font-size: 15px;
+                  color: #448bfc;">
+                  Sublot:
+</p> 
+<input type="checkbox" id="myCheck1">
+<button style="font-weight: 200; border-radius: 10px; background: #448bfc;" onclick="chek()">Հաստատել</button>
+
+        <br />
+        <p class="in">Թողարկման տարին:</p>
+        <select id="year" class="hover" style="border-radius: 8px">
+          <option disabled selected>Ընտրեք տարեթիվը</option>
+          <option value="2018">2018</option>
+          <option value="2019">2019</option>
+          <option value="2020">2020</option>
+          <option value="2021">2021</option>
+          <option value="2022">2022</option>
+          <option value="2023">2023</option>
+          <option value="2024">2024</option>
+          <option value="2025">2025</option>
+        </select>
+
+        <br />
+        <p class="in">Շարժիչի ծավալը:</p>
+        <input
+          type="number"
+          id="engine"
+          placeholder="Օրինակ` 2.0"
+          class="hover"
+          style="border-radius: 8px"
+        />
+        <br />
+
+        <button id = "calculateBtn" class="kl" onclick="calculateCosts()" style="font-weight: 700">
+          Հաշվել
+        </button>
+      </div>
+     <div id="co">
+  <div id="screenshot-target" style="display: grid; grid-template-columns: 1fr; gap: 0; font-family: 'Armenian', sans-serif;">
+    <!-- Логотип и название -->
+    <div class="log" style="background-color: black; padding: 10px; text-align: center; display: flex; align-items: center; justify-content: center;">
+      <img src="https://cdn.glitch.global/0a6a17fe-2186-4c71-9587-ae915d5484a4/photo_5276094855161958845_y-removebg.png?v=1731942984756" alt="InfernoImport Logo" style="height: 50px; margin-right: 15px;">
+      <p style="font-size: 24px; font-weight: bold; color: white; margin: 0;">InfernoImport</p>
+    </div>
+    
+    <!-- Таблица расчета -->
+    <table border="1" style="border-collapse: collapse; width: 100%; font-family: 'Roboto', sans-serif; font-size: 16px; text-align: left;">
+      <thead>
+        <tr>
+          <th style="font-weight: bold; font-size: 17px; text-align: center;">#</th>
+          <th style="font-weight: bold; font-size: 17px; text-align: center;">Նկարագրություն</th>
+          <th style="font-weight: bold; font-size: 17px;">Գումար</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="width: 5%; font-size: 16px; color: white; background-color: black; text-align: center; font-weight: bold;">1</td>
+          <td style="font-size: 16px; color: #000; background-color: #f16e26;">Մեքենայի արժեքը աճուրդում</td>
+          <td id="dem" style="text-align: right; font-size: 16px; color: #000; background-color: #f16e26;"></td>
+        </tr>
+        <tr>
+          <td style="font-size: 16px; color: white; background-color: black; text-align: center; font-weight: bold;">2</td>
+          <td style="font-size: 16px; color: #000; background-color: #f16e26;">FOB - աճուրդում միջնորդավճար</td>
+          <td id="dem1" style="text-align: right; font-size: 16px; color: #000; background-color: #f16e26;"></td>
+        </tr>
+        <tr>
+          <td style="font-size: 16px; color: white; background-color: black; text-align: center; font-weight: bold;">3</td>
+          <td style="font-size: 16px; color: #000; background-color: #f9ad34;">Տեղափոխում փակ կոնտեիներով</td>
+          <td id="dem2" style="text-align: right; font-size: 16px; color: #000; background-color: #f9ad34;"></td>
+        </tr>
+        <!-- Другие строки -->
+      <tr>
+      <td style="font-size: 16px; color: white; background-color: black; text-align: center; font-weight: bold;">4</td>
+      <td style="font-size: 16px; color: #000; background-color: #f9ad34;">Կազմակերպչական ծախսեր (SWIFT) 3 հատ, փաստաթղթեր, բրոքերական ծառայություն, կառի վճար</td>
+      <td id="dem3" style="text-align: right; font-size: 16px; color: #000; background-color: #f9ad34;"></td>
+    </tr>
+    <tr>
+      <td style="font-size: 16px; color: white; background-color: black; text-align: center; font-weight: bold;">5</td>
+      <td style="font-size: 16px; color: #white; background-color: #393332;">Մաքսազերծում տվյալ պահին գործող օրենքի (Հսկիչ գնով, ձեռք բերման օրվա կուրսով +/-)</td>
+      <td id="dem4" style="text-align: right; font-size: 16px; color: white; background-color: #393332;"></td>
+    </tr>
+    <tr>
+      <td style="font-size: 16px; color: white; background-color: black; text-align: center; font-weight: bold;">6</td>
+      <td style="font-size: 16px; color: white; background-color: #393332;">Շահութահարկ (Համաձայն ՀՀ օրենքի)</td>
+      <td id="dem5" style="text-align: right; font-size: 16px; color: white; background-color: #393332;"></td>
+    </tr>
+    <tr>
+      <td style="font-size: 16px; color: white; background-color: black; text-align: center; font-weight: bold;">7</td>
+      <td style="font-size: 16px; color: white; background-color: #393332;">ՍՊԸ միջնորդավճար 3%, բայց ոչ պակաս 250$ (Մեքենայի արժեք + FOB)</td>
+      <td id="dem6" style="text-align: right; font-size: 16px; color: white; background-color: #393332;"></td>
+    </tr>
+  </tbody>
+</table>
+          <table border="1" style="border-collapse: collapse; width: 100%; font-family: 'Roboto', sans-serif; font-size: 16px; text-align: left;">
+            <tr>
+      <td style="width: 50%; font-size: 18px; text-align: center; font-weight: bold; color: #333; background-color: white;">Ընդհանուր արժեք</td>
+      <td id="dem7" style="text-align: right; width: 50%; font-size: 16px; font-weight: bold; color: #333; background-color: white;"></td>
+    </tr>
+          </table>
+          <table border="1" style="border-collapse: collapse; width: 100%; font-family: 'Roboto', sans-serif; font-size: 16px; text-align: left;">
+            <tbody>
+              <tr>
+      <td id="dem8" style="font-size: 16px; color: #333; background-color: #f16e26; text-align: left;"></td>
+      <td style="font-size: 13px; color: black; background-color: white;">Դոլարին համապատասխան ՀՀ դրամ ենթակա է վճարման մեքենան գնելուց հետո 1(մեկ) աշխատանքային օրվա ընթացքում</td>
+    </tr>
+    <tr>
+      <td id="dem9" style="font-size: 16px; color: #333; background-color: #f9ad34; text-align: left;"></td>
+      <td style="font-size: 13px; color: black; background-color: white;">Դոլարին համապատասխան ՀՀ դրամ մեքենայի գնման հաջորդող 45 (քառասունհինգ) օրվա ընթացքում</td>
+    </tr>
+    <tr>
+      <td id="dem10" style="font-size: 16px; color: white; background-color: #393332; text-align: left;"></td>
+      <td style="font-size: 13px; color: black; background-color: white;">Դոլարին համապատասխան ՀՀ դրամ ավտոﬔքենայի ներմուծման վերաբերյալ ծանուցումը ստանալուց հետո 3 (երեք) օրվա ընթացքում</td>
+    </tr>
+            </tbody>
+          </table>
+</div>
+  <button id="screenshot-btn">Сделать скриншот</button>
+      </div>
+
+        
+        
+
+    </div>
+
+    <style type="text/css">
+
+  #ob {
+    position: fixed; /* Фиксированное позиционирование */
+    top: 0; /* Элемент в верхней части экрана */
+    left: 0; /* Элемент в левой части экрана */
+    width: 100vw; /* 100% ширины окна */
+    height: 100vh; /* 100% высоты окна */
+    box-sizing: border-box;
+    z-index: 0;
+    display: flex; /* Используем flexbox для центрирования */
+    align-items: center; /* Центрируем элементы по вертикали */
+    justify-content: center; /* Центрируем элементы по горизонтали */
+    font-size: 24px;   
+}
+
+.log {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    background-color: black;
+    border-radius: 8px 8px 0 0;
+}
+
+.log img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.log p {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+  .demo {
+    font-weight: bold;
+  }
+
+
+#ob::before {
+    content: '';
+    position: absolute;
+    z-index: -2;
+    left: -50%;
+    top: -50%;
+    width: 200%;
+    height: 200%;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-size: 50% 50%, 50% 50%;
+    background-position: 0 0, 100% 0, 100% 100%, 0 100%;
+    background-image: linear-gradient(#FF8C00, #FF8C00), linear-gradient(#696969, #696969), linear-gradient(#FF8C00, #FF8C00), linear-gradient(#696969, #696969);
+    animation: anim-ob 4s linear infinite;
+}
+#ob::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    left: 6px;
+    top: 6px;
+    width: calc(100% - 12px);
+    height: calc(100% - 12px);
+    background: black;
+    border-radius: 5px;
+}
+@keyframes anim-ob {
+    100% {
+        transform: rotate(1turn);
+    }
+}
+
+      .hover:hover {
+        background-color: orange;
+        width: 200px;
+      }
+
+      @keyframes gradient {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+      #vehicle:hover {
+        background-color: orange;
+        width: 200px;
+      }
+
+      .glav {
+        background-color: black;
+        width: 100%;
+      }
+
+      .button {
+        cursor: pointer;
+        outline: none;
+        border: none;
+        box-shadow: 0 6px #999;
+        width: 140px;
+        height: 60px;
+        background-color: orange;
+        font-size: 20px;
+        border-radius: 15px;
+        font-size: 20px;
+      }
+      .button:hover {
+        background-color: green;
+      }
+
+      .button:active {
+        background-color: #3e8e41;
+        box-shadow: 0 3px #666;
+        transform: translateY(3px);
+      }
+      #vindel {
+        margin-top: 10px;
+        cursor: pointer;
+        outline: none;
+        border: none;
+        box-shadow: 0 6px #999;
+        background-color: orange;
+        font-size: 20px;
+        border-radius: 8px;
+      }
+      #vindel:hover {
+        background-color: green;
+      }
+
+      #vindel:active {
+        background-color: #3e8e41;
+        box-shadow: 0 3px #666;
+        transform: translateY(3px);
+      }
+      
+      #text {
+        font-size: 19px;
+}
+
+
+      .kl {
+        cursor: pointer;
+        outline: none;
+        border: none;
+        box-shadow: 0 6px #999;
+        background-color: orange;
+        font-size: 20px;
+        border-radius: 8px;
+      }
+      .kl:hover {
+        background-color: green;
+      }
+
+      .kl:active {
+        background-color: #3e8e41;
+        box-shadow: 0 3px #666;
+        transform: translateY(3px);
+      }
+      
+      .in {
+        font-family: "Lato", sans-serif;
+        font-family: "Roboto", sans-serif;
+        margin-bottom: 5px;
+        font-weight: 900;
+        font-size: 20px;
+        color: orange;
+        text-align: left;
+      }
+
+      .demo {
+        margin-bottom: 5px;
+        font-weight: 900;
+        font-size: 20px;
+        color: orange;
+        text-align: left;
+      }
+
+      h1 {
+        color: #ff4500;
+        text-align: center;
+      }
+
+      /*#ob {
+        background-color: #121212;
+        margin-left: auto;
+        margin-right: auto;
+        background-size: cover;
+        border-style: solid;
+        border-color: red;
+        display: flex;
+        width: 600px;
+        height: 830px;
+        float: left;
+      }*/
+
+      #calc {
+        padding-left: 20px;
+        justify-content: center; /* Центрируем по вертикали */
+        align-items: center; /* Центрируем по горизонтали */
+        width: 300px;
+      }
+
+      #screenshot-target {
+    width: 100%; /* Ширина равна ширине родителя #co */
+    height: auto; /* Высота будет автоматически подстраиваться под содержимое */
+    display: grid; /* Используем сетку */
+    grid-template-columns: 1fr; /* Один столбец */
+    gap: 0; /* Нет промежутков между элементами */
+    font-family: 'Armenian', sans-serif; /* Шрифт */
+    background-color: inherit; /* Наследуем цвет фона от родителя, если необходимо */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 5px 0;
+    border: 1px solid #ddd;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table thead {
+    background-color: #f4f4f4;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+table th {
+    font-weight: bold;
+    text-align: center;
+    color: #555;
+}
+
+table td {
+    font-size: 14px;
+    color: white;
+}
+
+tbody tr:nth-child(odd) td {
+    background-color: #f9f9f9;
+}
+
+tbody tr:nth-child(even) td {
+    background-color: #fff;
+}
+
+tbody tr td:nth-child(1) {
+    text-align: center;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+}
+
+/* Индивидуальные цвета строк */
+tbody tr:nth-child(1) td:nth-child(2),
+tbody tr:nth-child(2) td:nth-child(2) {
+    background-color: #f16e26;
+}
+
+tbody tr:nth-child(3) td:nth-child(2),
+tbody tr:nth-child(4) td:nth-child(2) {
+    background-color: #f9ad34;
+}
+
+tbody tr:nth-child(5) td:nth-child(2),
+tbody tr:nth-child(6) td:nth-child(2),
+tbody tr:nth-child(7) td:nth-child(2) {
+    background-color: #393332;
+}
+
+/* Общая стоимость */
+tfoot td {
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #f8f9fa;
+    padding: 15px;
+}
+
+/* Примечания */
+table tbody td:first-child {
+    font-weight: bold;
+    text-align: left;
+    color: #555;
+}
+
+
+/* Кнопка */
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #333;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #555;
+}
+      
+      #co {
+    display: flex; /* Используем flexbox для центрирования */
+    flex-direction: column; /* Выстраиваем элементы по вертикали */
+    align-items: center; /* Центрируем элементы по горизонтали */
+    justify-content: center; /* Центрируем элементы по вертикали */
+    margin-top: 10px; /* Отступ сверху */
+    padding-right: 20px;
+    padding-left: 30px;
+    width: 500px; /* Ширина контейнера */
+    height: auto; /* Высота будет автоматически подстраиваться под содержимое */
+    color: white; /* Цвет текста */
+}
+
+      #col {
+        color: white;
+}
+
+      #vin {
+box-sizing: border-box;
+        display: flex;
+        clear: both;
+        float: left;
+        width: 400px;
+        height: 620px;
+font-family: "Lato", sans-serif;
+        font-family: "Roboto", sans-serif;
+font-size: 19px;
+color: orange;
+clear: both ;
+      }
+    </style>
+
+    <script>
+      function chek() {
+    var isChecked = document.getElementById("myCheck").checked;
+    console.log(isChecked);
+  }
+
+        function chek1() {
+    var isChecked1 = document.getElementById("myCheck1").checked;
+    console.log(isChecked1);
+  }
+
+  function toggleVisibility(id, isVisible) {
+    var element = document.getElementById(id);
+    element.hidden = !isVisible;
+  }
+
+  function mynewfunction() {
+    var auction = document.getElementById("auction").value;
+
+    if (auction === "copart") {
+      toggleVisibility("shipping", true);
+      toggleVisibility("largeshipping", false);
+    } else if (auction === "iaai") {
+      toggleVisibility("shipping", false);
+      toggleVisibility("largeshipping", true);
+    }
+  }
+
+  var hskich = 0; // Инициализация переменной hskich
+
+  function calculateCosts() {
+    // Функция для обработки изменения порта
+    function handlePortChange() {
+      let shippingElement = document.getElementById("shipping");
+      let selectedOption = shippingElement.options[shippingElement.selectedIndex];
+      let selectedClass = selectedOption.className;
+
+      // Определяем отображение классов и цен по штатам
+      const statePrices = {
+        texas: 2200,
+        california: 2300,
+        florida: 2100,
+        alabama: 2300,
+        alaska: 2200,
+        arizona: 2200,
+        arkansas: 2000,
+        colorado: 2200,
+        connecticut: 1800,
+        dc: 1800,
+        delaware: 1800,
+        georgia: 1600,
+        hawaii: 2200,
+        idaho: 2200,
+        illinois: 2200,
+        indiana: 2200,
+        iowa: 2200,
+        kansas: 2200,
+        kentucky: 2200,
+        louisiana: 2000,
+        maine: 1800,
+        maryland: 1800,
+        massachusetts: 1800,
+        michigan: 2200,
+        minnesota: 2200,
+        mississippi: 2000,
+        missouri: 2200,
+        montana: 2200,
+        nebraska: 2200,
+        nevada: 2200,
+        newhampshire: 2200,
+        newjersey: 1600,
+        newmexico: 2200,
+        newyork: 1700,
+        northcarolina: 1800,
+        northdakota: 2200,
+        ohio: 2200,
+        oklahoma: 2000,
+        oregon: 2200,
+        pennsylvania: 1800,
+        rhodeisland: 1800,
+        southcarolina: 1800,
+        southdakota: 2200,
+        tennessee: 2000,
+        utah: 2200,
+        vermont: 1800,
+        virginia: 1900,
+        washington: 2200,
+        westvirginia: 1800,
+        wisconsin: 2200,
+        wyoming: 2200
+      };
+
+      // Используем выбранный класс, чтобы получить цену
+      hskich = statePrices[selectedClass] || 0; // По умолчанию 0, если класс не найден
+
+      console.log(`hskich: ${hskich}`);
+    }
+
+    // Вызываем функцию при изменении порта
+    handlePortChange();
+
+    var price = parseInt(document.getElementById("price").value);
+    var year = parseInt(document.getElementById("year").value);
+    var engine = parseFloat(document.getElementById("engine").value);
+    var auction = document.getElementById("auction").value;
+    var shipping = parseInt(document.getElementById(auction === "copart" ? "shipping" : "largeshipping").value) + 15;
+    var kom = 250;
+    var kurs = parseFloat(document.getElementById("usd").value);
+
+    var fob = 0;
+    var straxovka = 0;
+    var bnapahpanakan = 0;
+    var ras = 0;
+
+    var isChecked = document.getElementById("myCheck").checked;
+    var isChecked1 = document.getElementById("myCheck1").checked;
+    
+    if (auction === 'copart') {
+                // Логика для Copart
+                if (price >= 500 && price <= 549.99) {
+                    fob = 340 + 15;
+                } else if (price >= 550 && price <= 599.99) {
+                    fob = 365 + 15;
+                } else if (price >= 600 && price <= 699.99) {
+                    fob = 365 + 15;
+                } else if (price >= 700 && price <= 799.99) {
+                    fob = 390 + 15;
+                } else if (price >= 800 && price <= 899.99) {
+                    fob = 410 + 15;
+                } else if (price >= 900 && price <= 999.99) {
+                    fob = 425 + 15;
+                } else if (price >= 1000 && price <= 1199.99) {
+                    fob = 465 + 15;
+                } else if (price >= 1200 && price <= 1299.99) {
+                    fob = 485 + 15;
+                } else if (price >= 1300 && price <= 1399.99) {
+                    fob = 500 + 15;
+                } else if (price >= 1400 && price <= 1499.99) {
+                    fob = 515 + 15;
+                } else if (price >= 1500 && price <= 1599.99) {
+                    fob = 540 + 15;
+                } else if (price >= 1600 && price <= 1699.99) {
+                    fob = 555 + 15;
+                } else if (price >= 1700 && price <= 1799.99) {
+                    fob = 575 + 15;
+                } else if (price >= 1800 && price <= 1999.99) {
+                    fob = 595 + 15;
+                } else if (price >= 2000 && price <= 2399.99) {
+                    fob = 630 + 15;
+                } else if (price >= 2400 && price <= 2499.99) {
+                    fob = 665 + 15;
+                } else if (price >= 2500 && price <= 2999.99) {
+                    fob = 700 + 15;
+                } else if (price >= 3000 && price <= 3499.99) {
+                    fob = 745 + 15;
+                } else if (price >= 3500 && price <= 3999.99) {
+                    fob = 795 + 15;
+                } else if (price >= 4000 && price <= 4499.99) {
+                    fob = 855 + 15;
+                } else if (price >= 4500 && price <= 4999.99) {
+                    fob = 880 + 15;
+                } else if (price >= 5000 && price <= 5999.99) {
+                    fob = 905 + 15;
+                } else if (price >= 6000 && price <= 6499.99) {
+                    fob = 975 + 15;
+                } else if (price >= 6500 && price <= 6999.99) {
+                    fob = 995 + 15;
+                } else if (price >= 7000 && price <= 7999.99) {
+                    fob = 1030 + 15;
+                } else if (price >= 8000 && price <= 9999.99) {
+                    fob = 1090 + 15;
+                } else if (price >= 10000 && price <= 11499.99) {
+                    fob = 1140 + 15;
+                } else if (price >= 11500 && price <= 11999.99) {
+                    fob = 1150 + 15;
+                } else if (price >= 12000 && price <= 12499.99) {
+                    fob = 1165 + 15;
+                } else if (price >= 12500 && price <= 14999.99) {
+                    fob = 1180 + 15;
+                } else if (price >= 15000) {
+                    fob = (price / 100) * 6 + 290 + 15;
+                } else {
+                    fob = "error";
+                }
+            } else if (auction === 'iaai') {
+                // Логика для IAAI
+                  if (price >= 500 && price <= 549.99) {
+                    fob = 355 + 15;
+                } else if (price >= 550 && price <= 599.99) {
+                    fob = 365 + 15;
+                } else if (price >= 600 && price <= 699.99) {
+                    fob = 380 + 15;
+                } else if (price >= 700 && price <= 799.99) {
+                    fob = 405 + 15;
+                } else if (price >= 800 && price <= 899.99) {
+                    fob = 425 + 15;
+                } else if (price >= 900 && price <= 999.99) {
+                    fob = 440 + 15;
+                } else if (price >= 1000 && price <= 1099.99) {
+                    fob = 480 + 15;
+                } else if (price >= 1100 && price <= 1199.99) {
+                    fob = 480 + 15;
+                } else if (price >= 1200 && price <= 1299.99) {
+                    fob = 500 + 15;
+                } else if (price >= 1300 && price <= 1399.99) {
+                    fob = 515 + 15;
+                } else if (price >= 1400 && price <= 1499.99) {
+                    fob = 530 + 15;
+                } else if (price >= 1500 && price <= 1599.99) {
+                    fob = 555 + 15;
+                } else if (price >= 1600 && price <= 1699.99) {
+                    fob = 570 + 15;
+                } else if (price >= 1700 && price <= 1799.99) {
+                    fob = 590 + 15;
+                } else if (price >= 1800 && price <= 1999.99) {
+                    fob = 610 + 15;
+                } else if (price >= 2000 && price <= 2199.99) {
+                    fob = 645 + 15;
+                } else if (price >= 2200 && price <= 2399.99) {
+                    fob = 680 + 15;
+                } else if (price >= 2400 && price <= 2499.99) {
+                    fob = 715 + 15;
+                } else if (price >= 2500 && price <= 2999.99) {
+                    fob = 760 + 15;
+                } else if (price >= 3000 && price <= 3499.99) {
+                    fob = 810 + 15;
+                } else if (price >= 3500 && price <= 3999.99) {
+                    fob = 870 + 15;
+                } else if (price >= 4000 && price <= 4499.99) {
+                    fob = 895 + 15;
+                } else if (price >= 4500 && price <= 4999.99) {
+                    fob = 920 + 15;
+                } else if (price >= 5000 && price <= 5999.99) {
+                    fob = 945 + 15;
+                } else if (price >= 6000 && price <= 6999.99) {
+                    fob = 990 + 15;
+                } else if (price >= 7000 && price <= 7999.99) {
+                    fob = 1010 + 15;
+                } else if (price >= 8000 && price <= 8499.99) {
+                    fob = 1105 + 15;
+                } else if (price >= 8500 && price <= 9999.99) {
+                    fob = 1125 + 15;
+                } else if (price >= 10000 && price <= 11499.99) {
+                    fob = 1155 + 15;
+                } else if (price >= 11500 && price <= 11999.99) {
+                    fob = 1165 + 15;
+                } else if (price >= 12000 && price <= 12499.99) {
+                    fob = 1180 + 15;
+                } else if (price >= 12500 && price <= 14999.99) {
+                    fob = 1195 + 15;
+                } else if (price >= 15000) {
+                    fob = (price / 100) * 6 + 305 + 15;
+                } else {
+                  fob = "error";
+                }
+        }
+
+
+var invoice = price + fob + hskich;
+var invoice1 = (price + fob + hskich)/kurs;
+var ras, bnapahpanakan, bnapahpanakan1, maqsaturq, aah;
+var kom = 250; // Убедитесь, что переменная определена // Задайте начальное значение для shipping
+
+if (year >= 2022) {
+    maqsaturq = invoice1 * 0.2;
+    aah = (invoice1 + maqsaturq) * 0.15;
+    bnapahpanakan = invoice1 * 0.02;
+    bnapahpanakan1 = ((price + fob)/kurs) * 0.02;
+    ras = Math.round((maqsaturq + aah + bnapahpanakan)*kurs);
+    console.log("bnapahpanakan:", bnapahpanakan, "maqsaturq:", maqsaturq, "aah:", aah);
+} else if (year >= 2020 && year < 2022) {
+    var maqsaturq1 = invoice1 * 0.2;
+    var kub1;
+
+    if (engine > 0 && engine <= 1) {
+        kub1 = 0.36 * 1000 * engine;
+    } else if (engine > 1 && engine <= 1.5) {
+        kub1 = 0.4 * 1000 * engine;
+    } else if (engine > 1.5 && engine <= 1.8) {
+        kub1 = 0.36 * 1000 * engine;
+    } else if (engine > 1.8 && engine <= 2.3) {
+        kub1 = 0.44 * 1000 * engine;
+    } else if (engine > 2.3 && engine <= 3) {
+        kub1 = 0.44 * 1000 * engine;
+    } else if (engine > 3) {
+        kub1 = 0.8 * 1000 * engine;
+    }
+
+    var maqsaturq2 = parseFloat(kub1);
+    maqsaturq = Math.max(maqsaturq1, maqsaturq2);
+    aah = (invoice1 + maqsaturq) * 0.2;
+    bnapahpanakan = invoice1 * 0.04;
+    bnapahpanakan1 = ((price + fob)/kurs) * 0.04;
+    ras = Math.round((maqsaturq + aah + bnapahpanakan)*kurs);
+    console.log(bnapahpanakan, maqsaturq, aah);
+} else if (year >= 2018 && year < 2020) {
+    var maqsaturq1 = invoice1 * 0.2;
+    var kub1;
+
+    if (engine > 0 && engine <= 1) {
+        kub1 = 0.36 * 1000 * engine;
+    } else if (engine > 1 && engine <= 1.5) {
+        kub1 = 0.4 * 1000 * engine;
+    } else if (engine > 1.5 && engine <= 1.8) {
+        kub1 = 0.36 * 1000 * engine;
+    } else if (engine > 1.8 && engine <= 2.3) {
+        kub1 = 0.44 * 1000 * engine;
+    } else if (engine > 2.3 && engine <= 3) {
+        kub1 = 0.44 * 1000 * engine;
+    } else if (engine > 3) {
+        kub1 = 0.8 * 1000 * engine;
+    }
+
+    var maqsaturq2 = parseFloat(kub1);
+    maqsaturq = Math.max(maqsaturq1, maqsaturq2);
+    aah = (invoice1 + maqsaturq) * 0.2;
+    bnapahpanakan = invoice1 * 0.06;
+    bnapahpanakan1 = ((price + fob)/kurs) * 0.06;
+    ras = Math.round((maqsaturq + aah + bnapahpanakan)*kurs);
+    console.log(bnapahpanakan, maqsaturq, aah);
+}
+
+// Вычисление итоговых значений
+var shah = Math.round(((price + fob + 2315 + ras) * 0.036)+100);
+var totalCost = price + fob + shipping + ras + kom + shah + 220;
+var one = Math.round(price + fob);
+var tue = Math.round(shipping + 220);
+var tree = Math.round(ras + kom + shah);
+
+// Проверка и вывод значений
+ let shipping12 = shipping + 300;
+let shipping11 = shipping + 300;
+let shipp = shipping + 200;
+let bn = Math.round(bnapahpanakan1); // Примерная стоимость
+
+// Проверяем состояние чекбоксов
+if (isChecked1) {
+    document.getElementById("dem").innerHTML = price + "$";
+    document.getElementById("dem1").innerHTML = fob + "$";
+    document.getElementById("dem2").innerHTML = shipping12 + "$";
+    document.getElementById("dem3").innerHTML = "220$";
+    document.getElementById("dem4").innerHTML = ras + "$";
+    document.getElementById("dem5").innerHTML = shah + "$";
+    document.getElementById("dem6").innerHTML = kom + "$";
+    document.getElementById("dem7").innerHTML = (price+fob+shipping12+220+ras+shah+kom) + "$";
+    document.getElementById("dem8").innerHTML = one + "$";
+    document.getElementById("dem9").innerHTML = (shipping12+220) + "$";
+    document.getElementById("dem10").innerHTML = tree + "$";
+} else if (!isChecked) {
+    document.getElementById("dem").innerHTML = price + "$";
+    document.getElementById("dem1").innerHTML = fob + "$";
+    document.getElementById("dem2").innerHTML = shipp + "$";
+    document.getElementById("dem3").innerHTML = "220$";
+    document.getElementById("dem4").innerHTML = ras + "$";
+    document.getElementById("dem5").innerHTML = shah + "$";
+    document.getElementById("dem6").innerHTML = kom + "$";
+    document.getElementById("dem7").innerHTML = totalCost + "$";
+    document.getElementById("dem8").innerHTML = one + "$";
+    document.getElementById("dem9").innerHTML = tue + "$";
+    document.getElementById("dem10").innerHTML = tree + "$";
+} else {
+    document.getElementById("dem").innerHTML = price + "$";
+    document.getElementById("dem1").innerHTML = fob + "$";
+    document.getElementById("dem2").innerHTML = shipping11 + "$";
+    document.getElementById("dem3").innerHTML = "110$";
+    document.getElementById("dem4").innerHTML = bn + "$";
+    document.getElementById("dem5").innerHTML = "0$";
+    document.getElementById("dem6").innerHTML = kom + "$";
+    document.getElementById("dem7").innerHTML = (price + fob + shipping11 + 110 + bn + kom) + "$";
+    document.getElementById("dem8").innerHTML = (price + fob) + "$";
+    document.getElementById("dem9").innerHTML = (shipping11 + 110) + "$";
+    document.getElementById("dem10").innerHTML = (bn + kom) + "$";
+}
+}
+      document.getElementById('screenshot-btn').addEventListener('click', function () {
+  html2canvas(document.getElementById('screenshot-target')).then(function (canvas) {
+    // Получаем изображение из canvas
+    canvas.toBlob(function (blob) {
+      // Создаем объект для работы с буфером обмена
+      navigator.clipboard.write([
+        new ClipboardItem({
+          [blob.type]: blob
+        })
+      ]).then(function () {
+        console.log('Скриншот сохранен в буфере обмена');
+      }, function (error) {
+        console.error('Ошибка при сохранении в буфер обмена: ', error);
+      });
+    });
+  });
+});
+
+</script>
+  </body>
+</html>
